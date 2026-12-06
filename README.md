@@ -9,8 +9,18 @@
 
 ## About
 
-I'm a **Frontend & React Native Developer** with 3+ years of experience building web and mobile applications.
-I work across the stack, from component-driven interfaces in React and Next.js to REST APIs on Node.js, with a focus on clean, maintainable code and products that feel fast and consistent on every screen.
+<table>
+  <tr>
+    <td width="230" valign="top">
+      <img src="assets/profile.jpg" alt="Mohamed Desokui" width="210" />
+    </td>
+    <td valign="middle">
+      I'm a <b>Frontend &amp; React Native Developer</b> with 3+ years of experience building web and mobile applications.
+      <br /><br />
+      I work across the stack, from component-driven interfaces in React and Next.js to REST APIs on Node.js, with a focus on clean, maintainable code and products that feel fast and consistent on every screen.
+    </td>
+  </tr>
+</table>
 
 <br />
 
