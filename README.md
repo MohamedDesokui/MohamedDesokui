@@ -1,7 +1,7 @@
 <!-- Header banner -->
 <div align="center">
 
-<img src="/profile.jpg" alt="Mohamed Desokui – Frontend & React Native Developer" width="100%" />
+<img src="/profile.jpg" alt="Mohamed Desokui – Frontend & React Native Developer" width="20%" />
 
 </div>
 
