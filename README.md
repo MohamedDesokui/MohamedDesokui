@@ -1,7 +1,7 @@
 <!-- Header banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:2563eb&height=220&section=header&text=Jacklien%20Kamal&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=Frontend%20%26%20React%20Native%20Developer&descSize=20&descAlignY=64&descColor=cbd5e1" alt="Jacklien Kamal – Frontend & React Native Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:2563eb&height=220&section=header&text=Mohamed%20Desokui&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=Frontend%20%26%20React%20Native%20Developer&descSize=20&descAlignY=64&descColor=cbd5e1" alt="Mohamed Desokui – Frontend & React Native Developer" width="100%" />
 
 </div>
 
